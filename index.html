@@ -27,11 +27,11 @@
                             <a class="nav-link active" aria-current="page" href="#">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Users</a>
+                            <a class="nav-link" href="./index.html">Users</a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="#">New</a>
+                            <a class="nav-link" href="./create.html">New</a>
                         </li>
                     </ul>
 
@@ -40,8 +40,10 @@
         </nav>
     </header>
     <main>
-        <section class="users p-2">
+       
+        <section class="users py-5">
             <div class="container">
+                <div  class="errorClass text-danger d-none">error</div>
                 <table class="table">
                     <thead>
                       <tr>
@@ -49,7 +51,9 @@
                         <th >Image</th>
                         <th>Action</th>
                       </tr>
-                    </thead>
+                    </thead> <div class="loader-container">
+                        <span class="loader"></span>
+                      </div>
                     <tbody class="users_data">
                      
                     </tbody>
